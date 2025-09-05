@@ -1,0 +1,27 @@
+# dependencies
+node_modules
+npm-debug.log
+yarn.lock
+.pnpm-debug.log
+
+# env files
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# build output
+dist
+coverage
+
+# git
+.git
+.gitignore
+
+
+# OS / editor junk
+.DS_Store
+*.swp
+.vscode
+.idea
